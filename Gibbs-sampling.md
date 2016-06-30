@@ -1,4 +1,4 @@
-[Gibbs sampling on Wikipedia](https://en.wikipedia.org/wiki/Gibbs_sampling)
+[Gibbs sampling on Wikipedia](https://en.wikipedia.org/wiki/Gibbs-sampling)
 
 * What is Gibbs sampling?|Gibbs_sampling#what-is-gibbs-sampling]]
 * How to use it in Bayesian Networks?
