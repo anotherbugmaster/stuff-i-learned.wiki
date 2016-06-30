@@ -1,6 +1,4 @@
-# Stuff I learned
-
-## Machine Learning
+### Machine Learning
 
 [[Gibbs sampling|Gibbs-sampling]]
 
