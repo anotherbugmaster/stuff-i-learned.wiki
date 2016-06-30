@@ -12,4 +12,8 @@ Every time we generating new coordinate, we substitute existing coordinate with 
 
 ### How to use it in Bayesian Networks?
 
+*There will be picture here*
+
 ### How to use it with 2-dimensional distributions?
+
+*There will be picture here*
