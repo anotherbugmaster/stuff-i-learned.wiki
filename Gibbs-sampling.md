@@ -12,8 +12,8 @@ Every time we generating new coordinate, we substitute existing coordinate with 
 
 ### How to use it in Bayesian Networks?
 
-[PDF in russian](https://github.com/anotherbugmaster/stuff-i-learned/blob/master/Machine-Learning/Gibbs%20Sampling%20(Bayesian%20Networks).pdf)
+[PDF in Russian](https://github.com/anotherbugmaster/stuff-i-learned/blob/master/Machine-Learning/Gibbs%20Sampling%20(Bayesian%20Networks).pdf)
 
 ### How to use it with 2-dimensional distributions?
 
-[PDF in russian](https://github.com/anotherbugmaster/stuff-i-learned/blob/master/Machine-Learning/Gibbs%20sampling%20(2-dimensional%20distibutions).pdf)
+[PDF in Russian](https://github.com/anotherbugmaster/stuff-i-learned/blob/master/Machine-Learning/Gibbs%20sampling%20(2-dimensional%20distibutions).pdf)
