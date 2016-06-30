@@ -2,8 +2,8 @@
 
 ## Machine Learning
 
-[Gibbs Sampling]()
+[[Gibbs sampling|Gibbs-sampling]]
 
-[Variable Elimination]()
+[[Variable elimination]]
 
-[EM-algorithm (Expectation-Maximization)]()
+[[EM-algorithm (Expectation-Maximization)]]
