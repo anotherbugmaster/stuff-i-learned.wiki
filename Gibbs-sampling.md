@@ -1,4 +1,4 @@
-* [[What is Gibbs sampling?|Gibbs-sampling#what-is-gibbs-sampling]]
+* [[What is the Gibbs sampling?|Gibbs-sampling#what-is-gibbs-sampling]]
 * [[How to use it in Bayesian Networks?|Gibbs-sampling#how-to-use-it-in-bayesian-networks?]]
 * [[How to use it with 2-dimensional distributions?|Gibbs-sampling#how-to-use-it-in-2-dimensional-distributions?]]
 
